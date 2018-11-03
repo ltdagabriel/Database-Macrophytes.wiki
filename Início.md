@@ -5,7 +5,7 @@
 * Acesso a internet
 
 ## Passos
-1.   Baixe o script disponível [aqui](www.aksdaksd)
+1.   Baixe o script disponível [aqui](https://drive.google.com/file/d/1XQ3fnZDMxEqzEO-Tt_RQwQ8-ErOVf1P0/view?usp=sharing)
 2. Após baixar a pasta descompacte o arquivo
 3. Acesse a pasta selecione o arquivo "Extração das macrófitas" e aperte Enter
 4. Agora abrirá uma janela para você selecionar um arquivo .csv com o padrão de entrada especificado
