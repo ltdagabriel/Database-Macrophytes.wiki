@@ -4,6 +4,7 @@
 * Python3
 * Acesso a internet
 
+## Passos
 1.   Baixe o script disponível [aqui](www.aksdaksd)
 2. Após baixar a pasta descompacte o arquivo
 3. Acesse a pasta selecione o arquivo "Extração das macrófitas" e aperte Enter
