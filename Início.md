@@ -1,4 +1,9 @@
 # Como utilizar o extração das macrófitas
+## Requisitos para o funcionamento
+* Sistema operacional: Windows (Testado no Windows 10)
+* Python3
+* Acesso a internet
+
 1.   Baixe o script disponível [aqui](www.aksdaksd)
 2. Após baixar a pasta descompacte o arquivo
 3. Acesse a pasta selecione o arquivo "Extração das macrófitas" e aperte Enter
@@ -7,7 +12,7 @@
  
 ![](https://github.com/ltdagabriel/Database-Macrophytes/blob/master/imagens/Screenshot_1.png?raw=true)
 
-6. Você pode clicar nos botões para iniciar a extração referente a cada uma das bases de dados
+6. Você deve clicar nos botões para iniciar a extração referente a cada uma das bases de dados, no entanto para fazer a relação entre o The Plant List e  o Flora Brasil é necessário que a extração esteja completa, isto é, os arquivos resultantes "FloraBrasil_log.csv" e "ThePlantList_log.csv" já devem ter sido gerados
 7. Após realizar a extração em todos as bases as barras de progresso deverão estar assim
 
 ![](https://github.com/ltdagabriel/Database-Macrophytes/blob/master/imagens/Screenshot_2.png?raw=true)
